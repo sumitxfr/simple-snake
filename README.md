@@ -1,6 +1,6 @@
 # 🐍 Simple Snake
 
-A classic Snake game built with **vanilla HTML, CSS, and JavaScript** — no frameworks, no build tools, no dependencies. Just open `snake.html` in any modern browser and play.
+A classic Snake game built with **vanilla HTML, CSS, and JavaScript** — no frameworks, no build tools, no dependencies. Just open `index.html` in any modern browser and play.
 
 ---
 
@@ -24,7 +24,7 @@ A classic Snake game built with **vanilla HTML, CSS, and JavaScript** — no fra
 
 ### Option 1 — Download and open
 1. Download or clone this repository
-2. Double-click **`snake.html`**
+2. Double-click **`index.html`**
 3. Play in your browser — that's it!
 
 ### Option 2 — Clone with Git
@@ -32,7 +32,7 @@ A classic Snake game built with **vanilla HTML, CSS, and JavaScript** — no fra
 git clone https://github.com/sumitxfr/simple-snake.git
 cd simple-snake
 ```
-Then open `snake.html` in your browser.
+Then open `index.html` in your browser.
 
 ---
 
@@ -78,7 +78,7 @@ No libraries, no frameworks, no installation required.
 
 ```
 simple-snake/
-├── snake.html   # The complete game (HTML + CSS + JS in one file)
+├── index.html   # The complete game (HTML + CSS + JS in one file)
 └── README.md    # This file
 ```
 
